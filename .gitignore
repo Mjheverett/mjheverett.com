@@ -27,3 +27,4 @@ go.work.sum
 # Hugo
 public/
 resources/_gen/
+.hugo_build.lock
